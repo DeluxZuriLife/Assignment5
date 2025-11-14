@@ -24,8 +24,8 @@ import assignment5
 Once you have entered the code in a pop up window will appear with buttons for you to generate shapes that will show up in your viewport window. 
 Be sure to experiment with the different shapes, but we may not have them all. Think outside of the box! 
 
-##Contributing 
+## Contributing 
 This code was created for Zuri Chavers in association with Will Muto for Tech Directing in Animation DIGM T680 
 
-##license 
+## License 
 This code has no specific license but is not intended for open source use and is protected under general copyright
